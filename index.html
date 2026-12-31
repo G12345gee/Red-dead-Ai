@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Dust &amp; Iron</title>
+<meta name="claude:search" content="Dust and Iron is a playable 3D Wild West open-world game. Ride a horse, hunt deer, fight bandits and follow the sheriff's missions on keyboard or touch.">
+<link href="https://fonts.googleapis.com/css2?family=Rye&family=Bitter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="hud"><div id="stats"></div><div id="goal"></div></div>
+<div id="cross"></div><div id="msg"></div>
+<div id="horsebar"><button data-k="KeyH">Call my horse (H)</button><button data-k="KeyM">Mount or dismount (M)</button></div>
+<div id="touch">
+  <div id="stick"><i></i></div>
+  <div id="btns"><button data-k="KeyE">△ Use</button><button data-k="KeyF">○ Fire</button><button data-k="KeyH">□ Call</button><button data-k="KeyM">✕ Mount</button><button data-k="ShiftLeft">R1 Run</button><button data-k="Space">Jump</button><button data-k="KeyQ">Slow</button><button data-k="KeyV">Sky</button></div>
+</div>
+<div id="start">
+  <h1>Dust &amp; Iron</h1>
+  <p>Find the sheriff in Redwater. He has work for you.</p>
+  <p>WASD move, Shift run, Space jump, mouse look. Click or F fires, right-click aims. E talks, shops and mounts. Q slows time, V changes weather. On touch, use the stick and drag to look.</p>
+  <button id="play">Ride in</button>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
